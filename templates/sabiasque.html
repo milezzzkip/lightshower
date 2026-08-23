@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>¿Sabías que...? ♡</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #fffdfd;
+            font-family: 'Poppins', sans-serif;
+            color: #6f5158;
+            overflow-x: hidden;
+        }
+
+        /* Decoraciones */
+
+        .decoracion {
+            position: fixed;
+            color: #f3b3c6;
+            font-size: 24px;
+            animation: flotar 4s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        .d1 {
+            top: 12%;
+            left: 10%;
+        }
+
+        .d2 {
+            top: 22%;
+            right: 11%;
+            animation-delay: 1s;
+        }
+
+        .d3 {
+            bottom: 16%;
+            left: 14%;
+            animation-delay: 2s;
+        }
+
+        .d4 {
+            bottom: 12%;
+            right: 15%;
+            animation-delay: 3s;
+        }
+
+        @keyframes flotar {
+            0%, 100% {
+                transform: translateY(0);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+
+        /* Contenedor */
+
+        .contenedor {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            padding: 60px 25px;
+            text-align: center;
+        }
+
+        .titulo-pequeno {
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #e4a0b5;
+            margin-bottom: 5px;
+        }
+
+        h1 {
+            font-family: 'Parisienne', cursive;
+            font-size: 62px;
+            font-weight: normal;
+            color: #d9829b;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            max-width: 500px;
+            margin: 0 auto 40px;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #8a6c73;
+        }
+
+        /* Tarjetas */
+
+        .tarjetas {
+            max-width: 850px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background: #ffffff;
+            padding: 30px 25px;
+            border-radius: 18px;
+            border: 1px solid #f3d1da;
+            box-shadow: 0 8px 25px rgba(220, 150, 170, 0.10);
+            transition: 0.35s ease;
+            animation: aparecer 0.8s ease both;
+        }
+
+        .tarjeta:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .tarjeta:nth-child(3) {
+            animation-delay: 0.30s;
+        }
+
+        .tarjeta:nth-child(4) {
+            animation-delay: 0.45s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-7px) rotate(1deg);
+            box-shadow: 0 14px 30px rgba(220, 150, 170, 0.18);
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .numero {
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #e5a0b5;
+            margin-bottom: 8px;
+        }
+
+        .pregunta {
+            font-family: 'Parisienne', cursive;
+            font-size: 31px;
+            color: #d98da4;
+            margin-bottom: 12px;
+        }
+
+        .respuesta {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #80656c;
+        }
+
+        .corazon {
+            color: #e7a0b4;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        /* Botón */
+
+        .volver {
+            display: inline-block;
+            margin-top: 40px;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #e9a5b8, #e9a07c);
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 14px;
+            transition: 0.3s ease;
+            box-shadow: 0 5px 15px rgba(220, 150, 150, 0.18);
+        }
+
+        .volver:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(220, 150, 150, 0.28);
+        }
+
+        /* Celular */
+
+        @media (max-width: 650px) {
+
+            .tarjetas {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+
+            h1 {
+                font-size: 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Decoraciones -->
+    <div class="decoracion d1">✦</div>
+    <div class="decoracion d2">♡</div>
+    <div class="decoracion d3">✧</div>
+    <div class="decoracion d4">♡</div>
+
+
+    <main class="contenedor">
+
+        <div class="titulo-pequeno">
+            pequeños pensamientos
+        </div>
+
+        <h1>¿Sabías que...? ♡</h1>
+
+        <p class="intro">
+            Algunas cosas quizá ya las sabes,
+            pero nunca está de más recordarlas.
+        </p>
+
+
+        <section class="tarjetas">
+
+            <!-- Tarjeta 1 -->
+            <article class="tarjeta">
+
+                <div class="numero">
+                    01
+                </div>
+
+                <div class="pregunta">
+                    ¿Sabías que...?
+                </div>
+
+                <p class="respuesta">
+                    te amo muchísimo, pero así de verdad mucho, pero taaanto tanto de que, demasiado, pero de manera inmensa peropero MUCHISISISISIMO.
+                </p>
+
+                <div class="corazon">
+                    ♡
+                </div>
+
+            </article>
+
+
+            <!-- Tarjeta 2 -->
+            <article class="tarjeta">
+
+                <div class="numero">
+                    02
+                </div>
+
+                <div class="pregunta">
+                    ¿Sabías que...?
+                </div>
+
+                <p class="respuesta">
+                    Eres la primera persona con la que he imaginado un futuro realmente bonito, en el que existe una familia y el lugar de mis sueños.
+                </p>
+
+                <div class="corazon">
+                    ♡
+                </div>
+
+            </article>
+
+
+            <!-- Tarjeta 3 -->
+            <article class="tarjeta">
+
+                <div class="numero">
+                    03
+                </div>
+
+                <div class="pregunta">
+                    ¿Sabías que...?
+                </div>
+
+                <p class="respuesta">
+                    El día que nos vimos estaba haciendome la fuerte para que no notaras lo nerviosa que me sentía por ver al amor de mi vida por primera vez.
+                </p>
+
+                <div class="corazon">
+                    ♡
+                </div>
+
+            </article>
+
+
+            <!-- Tarjeta 4 -->
+            <article class="tarjeta">
+
+                <div class="numero">
+                    04
+                </div>
+
+                <div class="pregunta">
+                    ¿Sabías que...?
+                </div>
+
+                <p class="respuesta">
+                    Nunca pensé que después del día en que nos vimos te estaría extrañando día con día y me la pase anhelando el momento en que pueda verte otra vez
+                </p>
+
+                <div class="corazon">
+                    ♡
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <a href="{{ url_for('pagina_principal') }}" class="volver">
+            ← Volver al inicio
+        </a>
+
+    </main>
+
+</body>
+</html>

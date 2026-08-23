@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Acceso concedido ✨</title>
+
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            margin: 0;
+
+            width: 100vw;
+
+            height: 100vh;
+
+            overflow: hidden;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            font-family: Georgia, serif;
+
+            background:
+
+                radial-gradient(
+                    circle at center,
+                    #fff5fa,
+                    #ffd9e7,
+                    #dceeff,
+                    #ffe2c7
+                );
+
+            animation: fondo 5s ease-in-out forwards;
+
+        }
+
+
+        .mensaje {
+
+            text-align: center;
+
+            opacity: 0;
+
+            transform: scale(0.7);
+
+            animation: aparecer 2s ease forwards;
+
+            z-index: 5;
+
+        }
+
+
+        .estrella {
+
+            font-size: 65px;
+
+            color: white;
+
+            text-shadow:
+
+                0 0 8px white,
+
+                0 0 20px #ffb6d0,
+
+                0 0 35px #bde0fe;
+
+            animation: brillar 1.5s infinite ease-in-out;
+
+        }
+
+
+        h1 {
+
+            margin: 20px 0 10px;
+
+            color: #e66a8c;
+
+            font-size: clamp(32px, 7vw, 52px);
+
+            text-shadow:
+
+                2px 2px 0 white;
+
+        }
+
+
+        p {
+
+            color: #c47765;
+
+            font-size: 20px;
+
+        }
+
+
+        /* DESTELLOS */
+
+        .destello {
+
+            position: absolute;
+
+            color: white;
+
+            font-size: 25px;
+
+            opacity: 0;
+
+            text-shadow:
+
+                0 0 8px white,
+
+                0 0 15px #ffc1d6;
+
+            animation: destello 2.5s ease-in-out infinite;
+
+        }
+
+
+        .d1 {
+
+            top: 15%;
+
+            left: 15%;
+
+            animation-delay: 0.2s;
+
+        }
+
+
+        .d2 {
+
+            top: 25%;
+
+            right: 20%;
+
+            animation-delay: 0.7s;
+
+        }
+
+
+        .d3 {
+
+            bottom: 20%;
+
+            left: 25%;
+
+            animation-delay: 1.2s;
+
+        }
+
+
+        .d4 {
+
+            bottom: 15%;
+
+            right: 15%;
+
+            animation-delay: 1.7s;
+
+        }
+
+
+        .d5 {
+
+            top: 45%;
+
+            left: 8%;
+
+            animation-delay: 0.9s;
+
+        }
+
+
+        .d6 {
+
+            top: 55%;
+
+            right: 8%;
+
+            animation-delay: 1.5s;
+
+        }
+
+
+        @keyframes aparecer {
+
+            0% {
+
+                opacity: 0;
+
+                transform: scale(0.7);
+
+            }
+
+            60% {
+
+                opacity: 1;
+
+                transform: scale(1.05);
+
+            }
+
+            100% {
+
+                opacity: 1;
+
+                transform: scale(1);
+
+            }
+
+        }
+
+
+        @keyframes brillar {
+
+            0%, 100% {
+
+                transform: scale(1) rotate(0deg);
+
+                opacity: 0.7;
+
+            }
+
+            50% {
+
+                transform: scale(1.25) rotate(15deg);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+        @keyframes destello {
+
+            0%, 100% {
+
+                opacity: 0;
+
+                transform: scale(0.5) rotate(0deg);
+
+            }
+
+            50% {
+
+                opacity: 1;
+
+                transform: scale(1.5) rotate(20deg);
+
+            }
+
+        }
+
+
+        @keyframes fondo {
+
+            0% {
+
+                background-position: center;
+
+            }
+
+            100% {
+
+                background-position: 80% 20%;
+
+            }
+
+        }
+
+
+        /* DESVANECIMIENTO */
+
+        body.salida {
+
+            animation: desaparecer 1.5s ease forwards;
+
+        }
+
+
+        @keyframes desaparecer {
+
+            from {
+
+                opacity: 1;
+
+            }
+
+            to {
+
+                opacity: 0;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- DESTELLOS -->
+
+    <div class="destello d1">✦</div>
+
+    <div class="destello d2">✧</div>
+
+    <div class="destello d3">✦</div>
+
+    <div class="destello d4">✧</div>
+
+    <div class="destello d5">✦</div>
+
+    <div class="destello d6">✧</div>
+
+
+    <!-- MENSAJE -->
+
+    <div class="mensaje">
+
+        <div class="estrella">
+            ✦
+        </div>
+
+        <h1>
+            Acceso concedido 💗
+        </h1>
+
+
+
+    </div>
+
+
+    <script>
+
+        setTimeout(function() {
+
+            document.body.classList.add("salida");
+
+        }, 3500);
+
+
+        setTimeout(function() {
+
+            window.location.href = "/inicio";
+
+        }, 5000);
+
+    </script>
+
+
+</body>
+
+</html>

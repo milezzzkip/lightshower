@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una carta para ti ♡</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #fffdfd;
+            font-family: 'Poppins', sans-serif;
+            color: #6f5158;
+            overflow-x: hidden;
+        }
+
+        /* Decoraciones */
+
+        .decoracion {
+            position: fixed;
+            color: #f3b3c6;
+            font-size: 24px;
+            animation: flotar 4s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        .d1 {
+            top: 12%;
+            left: 10%;
+        }
+
+        .d2 {
+            top: 20%;
+            right: 10%;
+            animation-delay: 1s;
+        }
+
+        .d3 {
+            bottom: 15%;
+            left: 15%;
+            animation-delay: 2s;
+        }
+
+        .d4 {
+            bottom: 12%;
+            right: 15%;
+            animation-delay: 3s;
+        }
+
+        @keyframes flotar {
+            0%, 100% {
+                transform: translateY(0);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+
+        /* Contenido */
+
+        .contenedor {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            min-height: 100vh;
+            padding: 60px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .titulo-pequeno {
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #e4a0b5;
+            margin-bottom: 5px;
+        }
+
+        h1 {
+            font-family: 'Parisienne', cursive;
+            font-size: 60px;
+            font-weight: normal;
+            color: #d9829b;
+            margin-bottom: 25px;
+        }
+
+        /* Imagen */
+
+        .imagen-carta {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 18px;
+            padding: 7px;
+            background: white;
+            border: 2px solid #f3c5d2;
+            box-shadow: 0 8px 22px rgba(220, 150, 170, 0.16);
+            margin-bottom: 30px;
+        }
+
+        /* Carta */
+
+        .carta {
+            width: 90%;
+            max-width: 700px;
+            background: #ffffff;
+            padding: 45px 50px;
+            border: 1px solid #f3d1da;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(220, 150, 170, 0.12);
+            position: relative;
+        }
+
+        .corazon-arriba {
+            text-align: center;
+            color: #e7a0b4;
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .saludo {
+            font-family: 'Parisienne', cursive;
+            font-size: 32px;
+            color: #df8fa6;
+            margin-bottom: 20px;
+        }
+
+        .texto {
+            font-size: 15px;
+            line-height: 2;
+            color: #755b62;
+            text-align: left;
+        }
+
+        .firma {
+            font-family: 'Parisienne', cursive;
+            font-size: 32px;
+            color: #e09aaa;
+            text-align: right;
+            margin-top: 30px;
+        }
+
+        /* Botón volver */
+
+        .volver {
+            margin-top: 30px;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #e9a5b8, #e9a07c);
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 14px;
+            transition: 0.3s ease;
+            box-shadow: 0 5px 15px rgba(220, 150, 150, 0.18);
+        }
+
+        .volver:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(220, 150, 150, 0.28);
+        }
+
+        /* Celular */
+
+        @media (max-width: 600px) {
+
+            h1 {
+                font-size: 48px;
+            }
+
+            .imagen-carta {
+                width: 200px;
+                height: 200px;
+            }
+
+            .carta {
+                padding: 30px 25px;
+            }
+
+            .texto {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Decoraciones -->
+    <div class="decoracion d1">✦</div>
+    <div class="decoracion d2">♡</div>
+    <div class="decoracion d3">✧</div>
+    <div class="decoracion d4">♡</div>
+
+
+    <main class="contenedor">
+
+        <div class="titulo-pequeno">
+            una pequeña carta
+        </div>
+
+        <h1>Para ti ♡</h1>
+
+
+        <!-- Imagen -->
+        <img
+            src="{{ url_for('static', filename='cccs.jpg') }}"
+            alt="♡"
+            class="imagen-carta"
+        >
+
+
+        <!-- Carta -->
+        <section class="carta">
+
+            <div class="corazon-arriba">
+                ♡
+            </div>
+
+            <div class="saludo">
+                Cielo mío...
+            </div>
+
+            <div class="texto">
+
+                <p>
+                    Un día super cualquiera te conocí, sin saber que a quién realmente estaba conociendo era al amor de mi vida.
+                </p>
+
+                <br>
+
+                <p>
+                    Sabes, a veces pienso en todas las cosas que tuvieron que pasar para poder conocerte, nunca fuí una persona de salir fuera de mi colegio, pero ese día si fue así y sé que tú también eres una persona que no solía salir mucho, es como, si el destino tuviese preparado el momento exacto en el que nos conoceríamos, pensar en ese tipo de cosas me hacen realmente feliz y a la mayoría de veces siento que conocerte ha sido como un sueño del que nunca quisiera despertar, sé que han pasado mil cosas ultimamente y sé que probable esto, más de una vez te haya hecho replantearte si esto funcionará, y créeme que yo también he pensado en todo eso, pero, si la vida organizo de manera tan perfecta el día en que nos íbamos a conocer, quizás fue por algo.
+                    Mi vida ha tu lado se ha sentido irreal, tu manera de amarme y de siempre estar presente en mi vida me han hecho darme cuenta cada día más y más del hombre más increíble que tengo a mi lado, realmente daría lo que fuera porque todo esto en verdad funcione, porque por más cosas que han pasado, sé que eres la única persona de la que realmente me he enamorado de una manera tan sincera, y eres la unica persona a la que quiero decirle "amor" por el resto de mi vida, se siente tan bien decirte que te amo, te extraño, ayer quise estar contigo, hoy quisiera estar contigo y créeme que mañana lo querre aún más.
+                </p>
+
+                <br>
+
+                <p>
+                    En verdad que te amo, Anthony, nunca he amado a alguién con la misma intensidad con la que te amo a ti, te amo infinitamente, y sé que esto que siento por ti, es algo que será solo para ti, no necesito nada más si estas conmigo <3.
+                </p>
+
+            </div>
+
+            <div class="firma">
+                Con cariño, 
+                <p>
+                 tu amada ♡
+            </div>
+
+        </section>
+
+
+        <!-- Volver -->
+<a href="{{ url_for('pagina_principal') }}" class="volver">
+    ← Volver al inicio
+</a>
+
+    </main>
+
+</body>
+</html>
